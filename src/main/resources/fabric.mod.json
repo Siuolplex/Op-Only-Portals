@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "op_only_portals",
+  "version": "${version}",
+  "name": "Op Only Portals",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "mixins": [
+    "op_only_portals.mixin.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  },
+  "accessWidener": "op_only_portals.classtweaker"
+}
